@@ -1,0 +1,16 @@
+{
+  "name": "web-proglv2",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9"
+  },
+  "description": "webproglv2-production-b2ea.up.railway.app",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

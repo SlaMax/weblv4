@@ -1,0 +1,6 @@
+[
+  { "id": "p1", "url": "image/photo1.png", "opis": "Prva fotografija" },
+  { "id": "p2", "url": "image/photo2.png", "opis": "Druga fotografija" },
+  { "id": "p3", "url": "image/photo3.png", "opis": "Treća fotografija" },
+  { "id": "p4", "url": "image/photo4.png", "opis": "Četvrta fotografija" }
+]
